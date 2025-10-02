@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagonal ABA Boxes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #dfdbdb;
+      padding: 50px;
+    }
+
+    .container {
+      position: relative;
+      width: 1500px;
+      height: 100px;
+      margin: auto;
+    }
+
+    .box {
+      width: 500px;
+      height: 400px;
+      border: 5px solid #000000;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      position: absolute;
+    }
+
+    /* Box A (top-left) */
+    .box1 {
+      top: 0;
+      left: 0;
+    }
+
+    /* Box B (diagonal offset) */
+    .box2 {
+      top: 405px; /* box height + border offset */
+      left: 505px;
+    }
+
+    /* Box A again (back to left, below B for ABA feel) */
+    .box3 {
+      top: 810px;  /* twice box height + borders */
+      left: 0;
+    }
+    .box4 {
+      top: 0px;
+      left: 1010px;
+    }
+    .box5 {
+      top: 810px;
+      left: 1010px;
+    }
+
+
+    .box img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="box box1">
+      <img src="https://imgs.search.brave.com/zoTWpDvlmXH-Ku8TfQAynWLfk0dmb0C-yUjqu6tBAJc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE1/Njc2ODUxMC9waG90/by9oYXJyeS1wb3R0/ZXItaW4tamFwYW4u/anBnP3M9NjEyeDYx/MiZ3PTAmaz0yMCZj/PWstQkRodG4td3d6/Y084SS01R0VhamJO/VElXeUV1WVFMLUtf/cGw0NXlIcWs9" alt="Image 1">
+    </div>
+
+    <div class="box box2">
+      <img src="https://imgs.search.brave.com/KNCbHf7JmPPoeN2VQ_bU1VOAFiG8XyfLqNkohpqA448/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk1UY3pOalV6/TWprME5sNUJNbDVC/YW5CblhrRnRaVGN3/TnpjeE5qVXdOQUBA/Ll9WMV9RTDc1X1VY/ODIwXy5qcGc" alt="Image 2">
+    </div>
+
+    
+    <div class="box box3">
+      <img src="https://imgs.search.brave.com/5bXJ1JNv-aOlyWnmfr9txfLkZqUx9iwipIR3VxekUDU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk1UTXdNVGsz/TlRRM09WNUJNbDVC/YW5CblhrRnRaVGN3/TURFeE5qVXdOQUBA/Ll9WMV9RTDc1X1VY/ODIwXy5qcGc" alt="Image 3">
+    </div>
+    <div class="box box4">
+      <img src="https://imgs.search.brave.com/nCDwSnaHOyZatSCiItgUo9DoBOGg_woJOalyij-reS0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9oYXJy/eS1wb3R0ZXItd2Fy/bmVyLWJyb3RoZXIt/c3R1ZGlvLXRvdXIt/ZW50cmFuY2UtYnJv/dGhlcnMtbG9uZG9u/LXVrLXdoZXJlLWZp/bG1lZC1hY3R1YWwt/ZmlsbS1zZXJpZXMt/bW92aWUtcG9zdGVy/LXByb3AtMTY0MTY5/MTkwLmpwZw" alt="Image 3">
+    </div>
+    <div class="box box5">
+      <img src="https://imgs.search.brave.com/sVoUBEU3DyS4GiO_-_qFmAxE4JXOrTWGzQgh2cukKDQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlpUZ3pOelV3/T1RrdE5tUTVNQzAw/TmpnMUxUazVZell0/WXpnMFpHVXlNemt6/WkRFeFhrRXlYa0Zx/Y0djQC5qcGc" alt="Image 2">
+    </div>
+
+  </div>
+
+</body>
+</html>
